@@ -45,7 +45,7 @@ export default function About() {
                 className="mb-6 mx-auto w-64 h-64 sm:w-80 sm:h-80 rounded-3xl overflow-hidden shadow-2xl border-4 border-white"
               >
                 <Image
-                  src="/profiel-image.jpeg"
+                  src="/my_pic.jpeg"
                   alt="Roohia"
                   width={320}
                   height={320}

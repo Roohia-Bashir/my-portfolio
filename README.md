@@ -221,7 +221,7 @@ The app can be deployed on any platform that supports Next.js:
 
 ### Update Personal Information
 
-1. **Profile Image:** Replace `/public/profiel-image.jpeg`
+1. **Profile Image:** Replace `/public/my_pic.jpeg`
 2. **Projects:** Edit `/lib/projects.ts`
 3. **Skills:** Update `SKILLS` object in `/components/Skills.tsx`
 4. **Contact Info:** Modify email and location in `/components/Contact.tsx` and `/components/Footer.tsx`
